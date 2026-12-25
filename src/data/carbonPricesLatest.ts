@@ -2,17 +2,33 @@ import type { PriceRecord } from '../types';
 import { CARBON_PRODUCTS_META } from '../utils/constants';
 import dayjs from 'dayjs';
 
-// 自动生成的碳价数据 - 更新时间: 2026-12-24 01:03:46
+// 自动生成的碳价数据 - 更新时间: 2026-12-25 01:00:58
 // 数据来源: 百度搜索
 
 // 最新碳价数据
 export const latestPrices = [
   {
+    productId: 'CEA',
+    name: '全国碳市场CEA',
+    price: 199,
+    change: 5,
+    date: '2026-12-25',
+    source: '百度搜索',
+  },
+  {
     productId: 'CCER',
     name: 'CCER',
-    price: 125,
+    price: 199,
     change: 5,
-    date: '2026-12-24',
+    date: '2026-12-25',
+    source: '百度搜索',
+  },
+  {
+    productId: 'BEA',
+    name: '北京碳配额BEA',
+    price: 199,
+    change: 5,
+    date: '2026-12-25',
     source: '百度搜索',
   },
 ];
